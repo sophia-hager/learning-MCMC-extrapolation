@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=64.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ebm"
+version = "0.0.1"
+description = "Energy-based models"
+authors = [
+  { name = "Nicholas Andrews", email = "noa@jhu.edu" },
+  { name = "Sophia Hager", email = "shager2@jhu.edu" },
+]
+license = { file = "LICENSE" }
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.7"
+dependencies = [
+  "requests>2",
+  "absl-py",
+  "ml-collections",
+  "adapter-transformers",
+  "torch",
+  "torchmetrics",
+  "bert-score",
+  "protobuf==3.20",
+  "einops==0.6.1",
+  "pytorch_lightning==2.0.3",
+  "pytorch_metric_learning==2.2.0",
+  "datasets",
+  "transformers>=4.40.0",
+  "pynvml",
+  "sentencepiece",
+  "peft",
+  "sacrebleu",
+  "tqdm",
+  "numpy",
+  "pandas"
+
+]
+
+[tool.setuptools]
+packages = ["ebm"]
